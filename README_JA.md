@@ -294,7 +294,7 @@ CC Switch は「最小限の介入」という設計原則に従っています�
 
 - **Windows**: Windows 10 以上
 - **macOS**: macOS 12 (Monterey) 以上
-- **Linux**: Ubuntu 22.04+ / Debian 11+ / Fedora 34+ など主要ディストリビューション
+- **Linux**: ネイティブパッケージは Ubuntu 22.04+ / Debian 12+ / Fedora 34+、Ubuntu 20.04 は Flatpak
 
 ### Windows ユーザー
 
@@ -335,8 +335,9 @@ paru -S cc-switch-bin
 - `CC-Switch-v{version}-Linux.deb`（Debian/Ubuntu）
 - `CC-Switch-v{version}-Linux.rpm`（Fedora/RHEL/openSUSE）
 - `CC-Switch-v{version}-Linux.AppImage`（汎用）
+- `CC-Switch-v{version}-Linux.flatpak`（Ubuntu 20.04 などの古いディストリビューション）
 
-> **Flatpak**：公式リリースには含まれていません。`.deb` から自分でビルドできます — 手順は [`flatpak/README.md`](flatpak/README.md) を参照してください。
+> **Linux 互換性**：ネイティブの `.deb`、`.rpm`、AppImage は WebKitGTK 4.1 / libsoup3 がある環境向けです。Ubuntu 20.04 は WebKitGTK 4.0 / libsoup2 のみのため、`.flatpak` パッケージを使用してください。
 
 <details>
 <summary><strong>アーキテクチャ概要</strong></summary>

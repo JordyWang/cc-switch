@@ -2,6 +2,8 @@
 
 This directory contains the Flatpak manifest (`com.ccswitch.desktop`) for CC Switch, used to convert the generated `.deb` artifact into an installable `.flatpak` package via CI or local builds.
 
+Flatpak is the supported GUI package for Ubuntu 20.04. Tauri 2 / wry links native Linux packages against WebKitGTK 4.1 and libsoup3, while Ubuntu 20.04 only provides WebKitGTK 4.0 and libsoup2 in its standard repositories. The Flatpak bundle runs against the GNOME runtime instead of the host WebKitGTK stack.
+
 ## Dependencies
 
 - `flatpak`

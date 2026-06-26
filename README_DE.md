@@ -294,7 +294,7 @@ Ausführliche Anleitungen zu jeder Funktion finden Sie im **[Benutzerhandbuch](d
 
 - **Windows**: Windows 10 und höher
 - **macOS**: macOS 12 (Monterey) und höher
-- **Linux**: Ubuntu 22.04+ / Debian 11+ / Fedora 34+ und andere gängige Distributionen
+- **Linux**: native Pakete für Ubuntu 22.04+ / Debian 12+ / Fedora 34+; Ubuntu 20.04 über Flatpak
 
 ### Windows-Nutzer
 
@@ -335,8 +335,9 @@ Laden Sie den neuesten Linux-Build von der Seite [Releases](../../releases) heru
 - `CC-Switch-v{version}-Linux.deb` (Debian/Ubuntu)
 - `CC-Switch-v{version}-Linux.rpm` (Fedora/RHEL/openSUSE)
 - `CC-Switch-v{version}-Linux.AppImage` (universell)
+- `CC-Switch-v{version}-Linux.flatpak` (Ubuntu 20.04 und andere ältere Distributionen)
 
-> **Flatpak**: Nicht in den offiziellen Releases enthalten. Sie können es selbst aus dem `.deb` bauen — eine Anleitung finden Sie unter [`flatpak/README.md`](flatpak/README.md).
+> **Linux-Kompatibilität**: Die nativen `.deb`-, `.rpm`- und AppImage-Pakete benötigen WebKitGTK 4.1 / libsoup3. Ubuntu 20.04 liefert nur WebKitGTK 4.0 / libsoup2, verwenden Sie dort daher das `.flatpak`-Paket.
 
 <details>
 <summary><strong>Architekturüberblick</strong></summary>

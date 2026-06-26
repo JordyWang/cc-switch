@@ -297,7 +297,7 @@ CC Switch macOS 版本已通过 Apple 代码签名和公证，可直接下载安
 
 - **Windows**：Windows 10 及以上
 - **macOS**：macOS 12 (Monterey) 及以上
-- **Linux**：Ubuntu 22.04+ / Debian 11+ / Fedora 34+ 等主流发行版
+- **Linux**：原生包支持 Ubuntu 22.04+ / Debian 12+ / Fedora 34+；Ubuntu 20.04 请使用 Flatpak
 
 ### Windows 用户
 
@@ -338,8 +338,9 @@ paru -S cc-switch-bin
 - `CC-Switch-v{版本号}-Linux.deb`（Debian/Ubuntu）
 - `CC-Switch-v{版本号}-Linux.rpm`（Fedora/RHEL/openSUSE）
 - `CC-Switch-v{版本号}-Linux.AppImage`（通用）
+- `CC-Switch-v{版本号}-Linux.flatpak`（Ubuntu 20.04 和其他较旧发行版）
 
-> **Flatpak**：官方 Release 不包含 Flatpak 包。如需使用，可从 `.deb` 自行构建 — 参见 [`flatpak/README.md`](flatpak/README.md)。
+> **Linux 兼容性**：原生 `.deb`、`.rpm` 和 AppImage 需要系统提供 WebKitGTK 4.1 / libsoup3。Ubuntu 20.04 只提供 WebKitGTK 4.0 / libsoup2，因此请使用 `.flatpak` 包。
 
 <details>
 <summary><strong>架构总览</strong></summary>
